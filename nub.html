@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <title> info user </title>
+  
+  
+  
+  <style>
+  
+  
+  /* Import a playful font */
+@import url('https://fonts.googleapis.com/css2?family=Fredoka+One&display=swap');
+
+body {
+  background-color: #f0f0f0; /* Light gray background */
+  background-image: radial-gradient(#d1d1d1 2px, transparent 2px);
+  background-size: 30px 30px; /* Subtle polka dot vibe */
+  font-family: 'Fredoka One', cursive;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px;
+  color: #222;
+}
+
+/* Header Styling */
+.info {
+  color: #e60012; /* Mickey Red */
+  text-shadow: 2px 2px 0px #000;
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+}
+
+/* Profile Image with Mickey Ears */
+img {
+  border: 8px solid #000;
+  border-radius: 50%;
+  padding: 5px;
+  background: #fff;
+  position: relative;
+  transition: transform 0.3s ease;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+img:hover {
+  transform: scale(1.1) rotate(5deg);
+}
+
+/* Info Text Styling */
+h2:not(.info) {
+  background: white;
+  width: 90%;
+  max-width: 500px;
+  padding: 15px 25px;
+  margin: 8px 0;
+  border-radius: 15px;
+  border-left: 10px solid #ffcc00; /* Mickey Yellow accent */
+  box-shadow: 4px 4px 0px #000;
+  font-size: 1.1rem;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* Label styling */
+label {
+  margin-top: 30px;
+  font-weight: bold;
+  color: #555;
+  text-transform: uppercase;
+}
+
+/* The Mickey "Back" Button */
+.c1 {
+  all: unset;
+  cursor: pointer;
+  background-color: #000; /* Black body */
+  color: #fff;
+  padding: 15px 50px;
+  font-size: 1.2rem;
+  border-radius: 50px;
+  position: relative;
+  margin-top: 15px;
+  transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  border: 3px solid #ffcc00;
+  text-align: center;
+}
+
+/* Mickey Glove/Ear Circles for button */
+.c1::before, .c1::after {
+  content: '';
+  position: absolute;
+  width: 30px;
+  height: 30px;
+  background: #000;
+  border-radius: 50%;
+  top: -10px;
+  z-index: -1;
+  transition: 0.3s;
+}
+
+.c1::before { left: 10px; }
+.c1::after { right: 10px; }
+
+/* Interaction Animations */
+.c1:hover {
+  background-color: #e60012; /* Turns Red on hover */
+  transform: translateY(-5px);
+  box-shadow: 0 10px 0px #8b0000;
+}
+
+.c1:hover::before { transform: translate(-15px, -10px); }
+.c1:hover::after { transform: translate(15px, -10px); }
+
+.c1:active {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0px #8b0000;
+}
+
+  
+  </style>
+  
+  
+  
+</head>
+<body>
+  
+  <h2 class="info">Info for Maranan  </h2>
+  <img src="Nature.jpeg" width="100px" height="100px">
+  <h2 class="name">Name : Jayvee </h2>
+  <h2 class="last">Last name : Maranan </h2>
+  <h2 class="middle">Middle name : N/A</h2>
+  <h2 class="course">Course: Bachelor of science information system</h2>
+  <h2 class="year">Year level & Section : 2 - A</h2>
+  <h2 class="age">Age : 20</h2>
+  <h2 class="gen">Gender : Male </h2>
+  <h2 class="add">address : Barangay pangyan glan sarangani province </h2>
+  
+  <label for="c1"> Button for back </label>
+  <a target="_self" href="intro.html"> <button class="c1"> Back </button></a>
+  
+</body>
+</html>
